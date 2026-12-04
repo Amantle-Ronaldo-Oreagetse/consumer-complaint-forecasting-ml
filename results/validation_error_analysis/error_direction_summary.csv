@@ -1,0 +1,6 @@
+Model,Overprediction,Underprediction,Exact Prediction
+Holt Damped Trend,8,16,0
+Holt Linear Trend,8,16,0
+Holt-Winters Additive,7,17,0
+Naive Baseline,6,18,0
+Seasonal Naive Baseline,3,21,0

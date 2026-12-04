@@ -1,0 +1,43 @@
+{
+    "project": "Consumer Complaint Forecasting",
+    "model_name": "Holt Damped Trend",
+    "model_type": "Exponential Smoothing",
+    "selection_basis": "Selected based on combined chronological validation performance.",
+    "validation_performance": {
+        "MAE": 146.598,
+        "RMSE": 182.242,
+        "WAPE_percent": 15.675
+    },
+    "final_test_performance": {
+        "MAE": 154.691,
+        "RMSE": 232.763,
+        "WAPE_percent": 12.983
+    },
+    "configuration": {
+        "trend": "add",
+        "damped_trend": true,
+        "seasonal": null,
+        "initialization_method": "estimated",
+        "optimized": true
+    },
+    "training_data": {
+        "observations": 74,
+        "start_month": "2017-06-01",
+        "end_month": "2023-07-01",
+        "target_variable": "complaint_count",
+        "frequency": "Monthly"
+    },
+    "forecast_configuration": {
+        "forecast_horizon": 12,
+        "forecast_start": "2023-08-01",
+        "forecast_end": "2024-07-01"
+    },
+    "software_versions": {
+        "python_compatible_model": "Python 3.14",
+        "pandas": "3.0.5",
+        "numpy": "2.5.2",
+        "statsmodels": "0.15.0",
+        "joblib": "1.6.0"
+    },
+    "model_file": "holt_damped_model.joblib"
+}
